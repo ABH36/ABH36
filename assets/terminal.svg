@@ -1,1 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 360" role="img" aria-label="Terminal: Abhishek Jain, Software Engineer at BDM Infotech, Indore"><style>text{font:600 16px 'Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}.r{animation:r .3s both}@keyframes r{from{opacity:0}to{opacity:1}}.k{animation:k 1s steps(2) infinite}@keyframes k{to{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="338" height="358" rx="12" fill="#0D1117" stroke="#00E5FF" stroke-opacity=".45"/><path d="M1 38H339" stroke="#00E5FF" stroke-opacity=".25"/><circle cx="22" cy="20" r="5.5" fill="#FF5F57"/><circle cx="41" cy="20" r="5.5" fill="#FEBC2E"/><circle cx="60" cy="20" r="5.5" fill="#28C840"/><text class="r" x="22" y="72" fill="#00E5FF" style="animation-delay:0.40s" xml:space="preserve">$ whoami</text><text class="r" x="22" y="99" fill="#C9D1D9" style="animation-delay:0.75s" xml:space="preserve">abhishek-jain</text><text class="r" x="22" y="126" fill="#00E5FF" style="animation-delay:1.10s" xml:space="preserve">$ cat role.txt</text><text class="r" x="22" y="153" fill="#C9D1D9" style="animation-delay:1.45s" xml:space="preserve">Software Engineer</text><text class="r" x="22" y="180" fill="#C9D1D9" style="animation-delay:1.80s" xml:space="preserve">BDM Infotech, Indore</text><text class="r" x="22" y="207" fill="#00E5FF" style="animation-delay:2.15s" xml:space="preserve">$ ls stack/</text><text class="r" x="22" y="234" fill="#C9D1D9" style="animation-delay:2.50s" xml:space="preserve">typescript  nextjs</text><text class="r" x="22" y="261" fill="#C9D1D9" style="animation-delay:2.85s" xml:space="preserve">nestjs  mongodb  redis</text><text class="r" x="22" y="288" fill="#00E5FF" style="animation-delay:3.20s" xml:space="preserve">$ status</text><text class="r" x="22" y="315" fill="#C9D1D9" style="animation-delay:3.55s" xml:space="preserve">building and shipping</text><rect class="k" x="22" y="328" width="10" height="18" fill="#00E5FF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" height="340">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#161B22"/>
+      <stop offset="100%" style="stop-color:#0D1117"/>
+    </linearGradient>
+    <linearGradient id="termBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1C2333"/>
+      <stop offset="100%" style="stop-color:#161B22"/>
+    </linearGradient>
+    <filter id="termGlow" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Terminal window -->
+  <g filter="url(#shadow)">
+    <rect x="10" y="10" width="480" height="320" fill="url(#termBg)" rx="12" stroke="#30363D" stroke-width="1"/>
+
+    <!-- Title bar -->
+    <rect x="10" y="10" width="480" height="38" fill="url(#termBar)" rx="12"/>
+    <rect x="10" y="36" width="480" height="12" fill="url(#termBar)"/>
+
+    <!-- Traffic lights -->
+    <circle cx="34" cy="29" r="6" fill="#FF5F57"/>
+    <circle cx="56" cy="29" r="6" fill="#FEBC2E"/>
+    <circle cx="78" cy="29" r="6" fill="#28C840"/>
+
+    <!-- Title -->
+    <text x="250" y="33" text-anchor="middle" fill="#8B949E" font-family="'SF Mono', monospace" font-size="12">abhishek@dev ~ zsh</text>
+  </g>
+
+  <!-- Terminal content -->
+  <g font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', 'SF Mono', monospace" font-size="13">
+
+    <!-- Line 1 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="0.5s"/>
+      <text x="30" y="78">
+        <tspan fill="#00FFA3">abhishek</tspan><tspan fill="#8B949E">@</tspan><tspan fill="#7B61FF">dev</tspan><tspan fill="#8B949E"> ~ $ </tspan><tspan fill="#C9D1D9">whoami</tspan>
+      </text>
+    </g>
+
+    <!-- Line 2 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="1s"/>
+      <text x="30" y="102" fill="#00E5FF" filter="url(#termGlow)">Full Stack Developer | Software Engineer</text>
+    </g>
+
+    <!-- Line 3 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="1.5s"/>
+      <text x="30" y="136">
+        <tspan fill="#00FFA3">abhishek</tspan><tspan fill="#8B949E">@</tspan><tspan fill="#7B61FF">dev</tspan><tspan fill="#8B949E"> ~ $ </tspan><tspan fill="#C9D1D9">cat interests.txt</tspan>
+      </text>
+    </g>
+
+    <!-- Line 4-6 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="2s"/>
+      <text x="30" y="160" fill="#C9D1D9">&#x26A1; Building scalable web apps</text>
+      <text x="30" y="180" fill="#C9D1D9">&#x1F527; Crafting developer tools</text>
+      <text x="30" y="200" fill="#C9D1D9">&#x1F680; Shipping SaaS products</text>
+    </g>
+
+    <!-- Line 7 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="2.8s"/>
+      <text x="30" y="234">
+        <tspan fill="#00FFA3">abhishek</tspan><tspan fill="#8B949E">@</tspan><tspan fill="#7B61FF">dev</tspan><tspan fill="#8B949E"> ~ $ </tspan><tspan fill="#C9D1D9">echo $EDUCATION</tspan>
+      </text>
+    </g>
+
+    <!-- Line 8 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="3.3s"/>
+      <text x="30" y="258" fill="#00E5FF" filter="url(#termGlow)">MCA (CS/AI) - SAGE University, Indore</text>
+    </g>
+
+    <!-- Line 9 - Prompt with cursor -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.3s" fill="freeze" begin="3.8s"/>
+      <text x="30" y="292">
+        <tspan fill="#00FFA3">abhishek</tspan><tspan fill="#8B949E">@</tspan><tspan fill="#7B61FF">dev</tspan><tspan fill="#8B949E"> ~ $ </tspan>
+      </text>
+      <rect x="168" y="279" width="8" height="16" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
