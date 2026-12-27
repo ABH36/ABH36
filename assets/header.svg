@@ -5,6 +5,7 @@
       <stop offset="50%" style="stop-color:#0F1923"/>
       <stop offset="100%" style="stop-color:#0D1117"/>
     </linearGradient>
+
     <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#00E5FF">
         <animate attributeName="stop-color" values="#00E5FF;#7B61FF;#00FFA3;#00E5FF" dur="6s" repeatCount="indefinite"/>
@@ -16,24 +17,35 @@
         <animate attributeName="stop-color" values="#00FFA3;#00E5FF;#7B61FF;#00FFA3" dur="6s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
+
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#00E5FF;stop-opacity:0"/>
       <stop offset="50%" style="stop-color:#00E5FF;stop-opacity:1"/>
       <stop offset="100%" style="stop-color:#7B61FF;stop-opacity:0"/>
     </linearGradient>
+
     <linearGradient id="lineGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#7B61FF;stop-opacity:0"/>
       <stop offset="50%" style="stop-color:#00FFA3;stop-opacity:1"/>
       <stop offset="100%" style="stop-color:#00E5FF;stop-opacity:0"/>
     </linearGradient>
+
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
+
     <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
       <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
+
     <radialGradient id="orbGrad1" cx="50%" cy="50%">
       <stop offset="0%" style="stop-color:#00E5FF;stop-opacity:0.15"/>
       <stop offset="100%" style="stop-color:#00E5FF;stop-opacity:0"/>
@@ -43,7 +55,11 @@
       <stop offset="100%" style="stop-color:#7B61FF;stop-opacity:0"/>
     </radialGradient>
   </defs>
+
+  <!-- Background -->
   <rect width="1200" height="400" fill="url(#bgGrad)" rx="12"/>
+
+  <!-- Grid pattern -->
   <g opacity="0.03">
     <line x1="0" y1="0" x2="0" y2="400" stroke="#00E5FF" stroke-width="1"/>
     <line x1="60" y1="0" x2="60" y2="400" stroke="#00E5FF" stroke-width="1"/>
@@ -73,6 +89,8 @@
     <line x1="0" y1="300" x2="1200" y2="300" stroke="#00E5FF" stroke-width="1"/>
     <line x1="0" y1="360" x2="1200" y2="360" stroke="#00E5FF" stroke-width="1"/>
   </g>
+
+  <!-- Floating orbs -->
   <circle cx="150" cy="100" r="120" fill="url(#orbGrad1)">
     <animate attributeName="cx" values="150;200;150" dur="12s" repeatCount="indefinite"/>
     <animate attributeName="cy" values="100;140;100" dur="10s" repeatCount="indefinite"/>
@@ -84,47 +102,95 @@
   <circle cx="600" cy="350" r="100" fill="url(#orbGrad1)" opacity="0.5">
     <animate attributeName="cx" values="600;650;600" dur="9s" repeatCount="indefinite"/>
   </circle>
+
+  <!-- Floating particles -->
   <g filter="url(#softGlow)">
-    <circle cx="100" cy="80" r="2" fill="#00E5FF" opacity="0"><animate attributeName="opacity" values="0;0.8;0" dur="4s" repeatCount="indefinite" begin="0s"/><animate attributeName="cy" values="80;40" dur="4s" repeatCount="indefinite" begin="0s"/></circle>
-    <circle cx="300" cy="320" r="1.5" fill="#00E5FF" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="3s" repeatCount="indefinite" begin="1s"/><animate attributeName="cy" values="320;280" dur="3s" repeatCount="indefinite" begin="1s"/></circle>
-    <circle cx="500" cy="350" r="2" fill="#00E5FF" opacity="0"><animate attributeName="opacity" values="0;0.7;0" dur="5s" repeatCount="indefinite" begin="0.5s"/><animate attributeName="cy" values="350;300" dur="5s" repeatCount="indefinite" begin="0.5s"/></circle>
-    <circle cx="800" cy="100" r="1.5" fill="#00E5FF" opacity="0"><animate attributeName="opacity" values="0;0.5;0" dur="4s" repeatCount="indefinite" begin="2s"/><animate attributeName="cy" values="100;60" dur="4s" repeatCount="indefinite" begin="2s"/></circle>
-    <circle cx="1100" cy="250" r="2" fill="#00E5FF" opacity="0"><animate attributeName="opacity" values="0;0.8;0" dur="3.5s" repeatCount="indefinite" begin="1.5s"/><animate attributeName="cy" values="250;200" dur="3.5s" repeatCount="indefinite" begin="1.5s"/></circle>
-    <circle cx="200" cy="280" r="1.8" fill="#7B61FF" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="4.5s" repeatCount="indefinite" begin="0.8s"/><animate attributeName="cy" values="280;230" dur="4.5s" repeatCount="indefinite" begin="0.8s"/></circle>
-    <circle cx="700" cy="350" r="2" fill="#7B61FF" opacity="0"><animate attributeName="opacity" values="0;0.7;0" dur="3.8s" repeatCount="indefinite" begin="1.2s"/><animate attributeName="cy" values="350;290" dur="3.8s" repeatCount="indefinite" begin="1.2s"/></circle>
-    <circle cx="1050" cy="120" r="1.5" fill="#7B61FF" opacity="0"><animate attributeName="opacity" values="0;0.5;0" dur="5s" repeatCount="indefinite" begin="2.5s"/><animate attributeName="cy" values="120;70" dur="5s" repeatCount="indefinite" begin="2.5s"/></circle>
-    <circle cx="400" cy="150" r="1.5" fill="#00FFA3" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="4.2s" repeatCount="indefinite" begin="0.3s"/><animate attributeName="cy" values="150;100" dur="4.2s" repeatCount="indefinite" begin="0.3s"/></circle>
-    <circle cx="900" cy="300" r="2" fill="#00FFA3" opacity="0"><animate attributeName="opacity" values="0;0.5;0" dur="3.6s" repeatCount="indefinite" begin="1.8s"/><animate attributeName="cy" values="300;250" dur="3.6s" repeatCount="indefinite" begin="1.8s"/></circle>
+    <circle cx="100" cy="80" r="2" fill="#00E5FF">
+      <animate attributeName="opacity" values="0;0.8;0" dur="4s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="cy" values="80;40" dur="4s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle cx="300" cy="320" r="1.5" fill="#00E5FF">
+      <animate attributeName="opacity" values="0;0.6;0" dur="3s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="cy" values="320;280" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle cx="500" cy="350" r="2" fill="#00E5FF">
+      <animate attributeName="opacity" values="0;0.7;0" dur="5s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="cy" values="350;300" dur="5s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="800" cy="100" r="1.5" fill="#00E5FF">
+      <animate attributeName="opacity" values="0;0.5;0" dur="4s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="cy" values="100;60" dur="4s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    <circle cx="1100" cy="250" r="2" fill="#00E5FF">
+      <animate attributeName="opacity" values="0;0.8;0" dur="3.5s" repeatCount="indefinite" begin="1.5s"/>
+      <animate attributeName="cy" values="250;200" dur="3.5s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+    <circle cx="200" cy="280" r="1.8" fill="#7B61FF">
+      <animate attributeName="opacity" values="0;0.6;0" dur="4.5s" repeatCount="indefinite" begin="0.8s"/>
+      <animate attributeName="cy" values="280;230" dur="4.5s" repeatCount="indefinite" begin="0.8s"/>
+    </circle>
+    <circle cx="700" cy="350" r="2" fill="#7B61FF">
+      <animate attributeName="opacity" values="0;0.7;0" dur="3.8s" repeatCount="indefinite" begin="1.2s"/>
+      <animate attributeName="cy" values="350;290" dur="3.8s" repeatCount="indefinite" begin="1.2s"/>
+    </circle>
+    <circle cx="1050" cy="120" r="1.5" fill="#7B61FF">
+      <animate attributeName="opacity" values="0;0.5;0" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+      <animate attributeName="cy" values="120;70" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+    </circle>
+    <circle cx="400" cy="150" r="1.5" fill="#00FFA3">
+      <animate attributeName="opacity" values="0;0.6;0" dur="4.2s" repeatCount="indefinite" begin="0.3s"/>
+      <animate attributeName="cy" values="150;100" dur="4.2s" repeatCount="indefinite" begin="0.3s"/>
+    </circle>
+    <circle cx="900" cy="300" r="2" fill="#00FFA3">
+      <animate attributeName="opacity" values="0;0.5;0" dur="3.6s" repeatCount="indefinite" begin="1.8s"/>
+      <animate attributeName="cy" values="300;250" dur="3.6s" repeatCount="indefinite" begin="1.8s"/>
+    </circle>
   </g>
-  <line x1="100" y1="60" x2="1100" y2="60" stroke="url(#lineGrad)" stroke-width="1" opacity="0.4">
+
+  <!-- Top decorative line -->
+  <line x1="100" y1="60" x2="1100" y2="60" stroke="url(#lineGrad)" stroke-width="1">
     <animate attributeName="opacity" values="0.2;0.5;0.2" dur="4s" repeatCount="indefinite"/>
   </line>
-  <text x="600" y="130" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" letter-spacing="6">
-    <tspan opacity="0">HELLO WORLD, I'M</tspan>
-    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="0.3s"/>
+
+  <!-- Greeting text -->
+  <text x="600" y="130" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" letter-spacing="6">HELLO WORLD, I'M
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite"/>
   </text>
-  <text x="600" y="210" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" letter-spacing="3" filter="url(#glow)">
-    <tspan opacity="0">ABHISHEK JAIN</tspan>
-    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="0.8s"/>
+
+  <!-- Main name - ALWAYS VISIBLE with gradient shift -->
+  <text x="600" y="210" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" letter-spacing="3" filter="url(#glow)">ABHISHEK JAIN</text>
+
+  <!-- Glow pulse behind name -->
+  <text x="600" y="210" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" letter-spacing="3" filter="url(#softGlow)">
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite"/>
+    ABHISHEK JAIN
   </text>
-  <text x="600" y="260" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="300" letter-spacing="8">
-    <tspan opacity="0">FULL STACK DEVELOPER</tspan>
-    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="1.3s"/>
-  </text>
-  <g opacity="0" filter="url(#glow)">
-    <animate attributeName="opacity" values="0;1" dur="0.5s" fill="freeze" begin="1.8s"/>
-    <circle cx="460" cy="256" r="3" fill="#00E5FF"><animate attributeName="r" values="3;4;3" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="740" cy="256" r="3" fill="#7B61FF"><animate attributeName="r" values="3;4;3" dur="2s" repeatCount="indefinite" begin="0.5s"/></circle>
+
+  <!-- Role text -->
+  <text x="600" y="260" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="300" letter-spacing="8">FULL STACK DEVELOPER</text>
+
+  <!-- Accent dots -->
+  <g filter="url(#glow)">
+    <circle cx="460" cy="256" r="3" fill="#00E5FF">
+      <animate attributeName="r" values="3;4;3" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="740" cy="256" r="3" fill="#7B61FF">
+      <animate attributeName="r" values="3;4;3" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
   </g>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="1.6s"/>
-    <text x="600" y="310" text-anchor="middle" fill="#58A6FF" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" letter-spacing="2">&#x1F4CD; INDORE, INDIA &#160;&#x2022;&#160; SOFTWARE ENGINEER @ BDM INFOTECH</text>
-  </g>
-  <line x1="100" y1="345" x2="1100" y2="345" stroke="url(#lineGrad2)" stroke-width="1" opacity="0.4">
+
+  <!-- Location line -->
+  <text x="600" y="310" text-anchor="middle" fill="#58A6FF" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" letter-spacing="2">&#x1F4CD; INDORE, INDIA &#160;&#x2022;&#160; SOFTWARE ENGINEER @ SDM INFOTECH</text>
+
+  <!-- Bottom decorative line -->
+  <line x1="100" y1="345" x2="1100" y2="345" stroke="url(#lineGrad2)" stroke-width="1">
     <animate attributeName="opacity" values="0.2;0.5;0.2" dur="4s" repeatCount="indefinite" begin="1s"/>
   </line>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;0.4" dur="1s" fill="freeze" begin="2s"/>
+
+  <!-- Corner accents -->
+  <g opacity="0.4">
     <path d="M 20 380 L 20 360 L 40 360" stroke="#00E5FF" stroke-width="1.5" fill="none"/>
     <path d="M 1180 380 L 1180 360 L 1160 360" stroke="#7B61FF" stroke-width="1.5" fill="none"/>
     <path d="M 20 20 L 20 40 L 40 40" stroke="#00FFA3" stroke-width="1.5" fill="none" opacity="0.5"/>
