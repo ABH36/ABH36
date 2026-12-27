@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" role="img" aria-label=""><defs><linearGradient id="g"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs><style>.a{animation:m 9s linear infinite}.b{animation:m 14s linear infinite reverse}@keyframes m{to{transform:translateX(-900px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><path class="b" fill="url(#g)" opacity=".35" d="M0 40Q225 0 450 40T900 40T1350 40T1800 40V90H0Z"/><path class="a" fill="url(#g)" opacity=".85" d="M0 58Q225 28 450 58T900 58T1350 58T1800 58V90H0Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+  <defs>
+    <linearGradient id="footGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00E5FF;stop-opacity:0.3"/>
+      <stop offset="50%" style="stop-color:#7B61FF;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#00FFA3;stop-opacity:0.3"/>
+    </linearGradient>
+    <linearGradient id="footGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#7B61FF;stop-opacity:0.2"/>
+      <stop offset="50%" style="stop-color:#00E5FF;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#7B61FF;stop-opacity:0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Wave 1 -->
+  <path d="M0,60 C200,20 400,100 600,60 C800,20 1000,100 1200,60 L1200,120 L0,120 Z" fill="url(#footGrad1)" opacity="0.6">
+    <animate attributeName="d"
+      values="M0,60 C200,20 400,100 600,60 C800,20 1000,100 1200,60 L1200,120 L0,120 Z;
+              M0,60 C200,100 400,20 600,60 C800,100 1000,20 1200,60 L1200,120 L0,120 Z;
+              M0,60 C200,20 400,100 600,60 C800,20 1000,100 1200,60 L1200,120 L0,120 Z"
+      dur="8s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Wave 2 -->
+  <path d="M0,80 C300,50 500,110 700,80 C900,50 1100,110 1200,80 L1200,120 L0,120 Z" fill="url(#footGrad2)" opacity="0.4">
+    <animate attributeName="d"
+      values="M0,80 C300,50 500,110 700,80 C900,50 1100,110 1200,80 L1200,120 L0,120 Z;
+              M0,80 C300,110 500,50 700,80 C900,110 1100,50 1200,80 L1200,120 L0,120 Z;
+              M0,80 C300,50 500,110 700,80 C900,50 1100,110 1200,80 L1200,120 L0,120 Z"
+      dur="6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Bottom text -->
+  <text x="600" y="110" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" letter-spacing="4" opacity="0.6">
+    CRAFTED WITH &#x2764; BY ABHISHEK JAIN
+  </text>
+</svg>
