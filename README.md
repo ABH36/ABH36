@@ -214,12 +214,12 @@ approach:
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ABH36&show_icons=true&theme=github_dark&bg_color=0D1117&hide_border=true&icon_color=00E5FF&title_color=00E5FF&text_color=C9D1D9&ring_color=7B61FF" alt="GitHub Stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=ABH36&show_icons=true&theme=github_dark&bg_color=0D1117&hide_border=true&icon_color=00E5FF&title_color=00E5FF&text_color=C9D1D9&ring_color=7B61FF" alt="GitHub Stats" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=ABH36&theme=github-dark-blue&background=0D1117&ring=00E5FF&fire=7B61FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D&hide_border=true" alt="Streak Stats" />
 
   <br><br>
 
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABH36&layout=compact&theme=github_dark&bg_color=0D1117&hide_border=true&title_color=00E5FF&text_color=C9D1D9" alt="Top Languages" />
+  <img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ABH36&layout=compact&theme=github_dark&bg_color=0D1117&hide_border=true&title_color=00E5FF&text_color=C9D1D9" alt="Top Languages" />
 
   <br><br>
 
@@ -242,7 +242,7 @@ approach:
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABH36/ABH36/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABH36/ABH36/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/ABH36/ABH36/output/github-snake-dark.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/ABH36/ABH36/output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
