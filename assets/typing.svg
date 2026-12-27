@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 60" role="img" aria-label="TypeScript · Next.js · NestJS · MongoDB; Booking platforms, SaaS tools, client sites; SEO tooling with RankHelper; Leading the dev team at BDM Infotech, Indore"><style>text{font:700 24px 'Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace;fill:#00E5FF}.g{opacity:0;animation:sh 16s infinite}@keyframes sh{0%,24.4%{opacity:1}25.0%,100%{opacity:0}}.c{transform:translateX(var(--w));animation:ty 16s infinite}@keyframes ty{0%{transform:none}12.5%,100%{transform:translateX(var(--w))}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.g:first-of-type{opacity:1}}</style><rect width="900" height="60" rx="8" fill="#0D1117"/><g class="g" style="animation-delay:0s"><svg x="169" y="0" width="578" height="60"><text x="0" y="38" textLength="562">TypeScript · Next.js · NestJS · MongoDB</text><g class="c" style="animation-delay:0s;--w:562px;animation-timing-function:steps(39)"><rect width="582" height="60" fill="#0D1117"/><rect x="2" y="16" width="3" height="28" fill="#00E5FF"/></g></svg></g><g class="g" style="animation-delay:4s"><svg x="140" y="0" width="635" height="60"><text x="0" y="38" textLength="619">Booking platforms, SaaS tools, client sites</text><g class="c" style="animation-delay:4s;--w:619px;animation-timing-function:steps(43)"><rect width="639" height="60" fill="#0D1117"/><rect x="2" y="16" width="3" height="28" fill="#00E5FF"/></g></svg></g><g class="g" style="animation-delay:8s"><svg x="256" y="0" width="405" height="60"><text x="0" y="38" textLength="389">SEO tooling with RankHelper</text><g class="c" style="animation-delay:8s;--w:389px;animation-timing-function:steps(27)"><rect width="409" height="60" fill="#0D1117"/><rect x="2" y="16" width="3" height="28" fill="#00E5FF"/></g></svg></g><g class="g" style="animation-delay:12s"><svg x="133" y="0" width="650" height="60"><text x="0" y="38" textLength="634">Leading the dev team at BDM Infotech, Indore</text><g class="c" style="animation-delay:12s;--w:634px;animation-timing-function:steps(44)"><rect width="654" height="60" fill="#0D1117"/><rect x="2" y="16" width="3" height="28" fill="#00E5FF"/></g></svg></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60">
+  <defs>
+    <linearGradient id="typeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0D1117"/>
+      <stop offset="100%" style="stop-color:#0D1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="60" fill="url(#typeBg)" rx="8"/>
+  <text x="380" y="37" fill="#00FFA3" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace" font-size="16" font-weight="600">
+    <tspan fill="#7B61FF">const</tspan><tspan fill="#C9D1D9"> skills</tspan><tspan fill="#8B949E"> = </tspan><tspan fill="#00E5FF">[</tspan>
+  </text>
+  <text x="600" y="37" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace" font-size="16" font-weight="500" fill="#C9D1D9">
+    <tspan>"TypeScript"</tspan>
+    <animate attributeName="opacity" values="1;1;0;0" dur="12s" repeatCount="indefinite" begin="0s" keyTimes="0;0.2;0.24;1"/>
+  </text>
+  <text x="600" y="37" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace" font-size="16" font-weight="500" fill="#C9D1D9">
+    <tspan>"Next.js"</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" dur="12s" repeatCount="indefinite" begin="0s" keyTimes="0;0.24;0.26;0.48;0.5;1"/>
+  </text>
+  <text x="600" y="37" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace" font-size="16" font-weight="500" fill="#C9D1D9">
+    <tspan>"NestJS"</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" dur="12s" repeatCount="indefinite" begin="0s" keyTimes="0;0.5;0.52;0.72;0.74;1"/>
+  </text>
+  <text x="600" y="37" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace" font-size="16" font-weight="500" fill="#C9D1D9">
+    <tspan>"MongoDB"</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0" dur="12s" repeatCount="indefinite" begin="0s" keyTimes="0;0.74;0.76;0.96;1"/>
+  </text>
+  <text x="820" y="37" fill="#00E5FF" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace" font-size="16" font-weight="600">]</text>
+  <rect x="832" y="22" width="2" height="20" fill="#00E5FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
